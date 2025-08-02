@@ -8,8 +8,8 @@ function App() {
   const redLine: number[][] = [];
 
   // split each element based on length of array (wanted in case of question) to single chart and multiple chart(for three colors)
-  allData.map((obj) =>
-    obj.data.map((element) => {
+  allData.forEach((obj) =>
+    obj.data.forEach((element) => {
       if (Array.isArray(element[1])) {
         const index = element[1].findIndex((data) => data !== null);
         index === 0
