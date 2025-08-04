@@ -24,7 +24,7 @@ function App() {
   );
 
   return (
-    <>
+    <div className="w-[1640px]">
       <div>
         <h3 className="text-center text-white font-bold italic tracking-wider py-2 bg-fuchsia-950">
           Mohammad hajifattah{" "}
@@ -50,7 +50,7 @@ function App() {
           )}
         </div>
       ))}
-    </>
+    </div>
   );
 }
 
